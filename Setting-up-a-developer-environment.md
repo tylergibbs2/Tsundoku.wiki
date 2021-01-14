@@ -36,6 +36,7 @@ After setting up the files below, use `Ctrl+Shift+B` to build all TypeScript fil
         "target": "es5",
         "outDir": "../tsundoku/blueprints/ux/static/js",
         "removeComments": true,
+        "module": "none",
         "lib": ["ES2016", "DOM"]
     },
     "include": [
