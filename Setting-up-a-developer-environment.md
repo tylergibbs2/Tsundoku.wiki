@@ -3,7 +3,7 @@
 ## Requirements
 
 * All requirements from normal installation
-* Node.js (only if modifying the TypeScript)
+* Node.js (with Yarn)
 
 ## Installation
 
@@ -14,7 +14,7 @@ python -m venv .venv
 # WINDOWS: .venv\Scripts\activate
 # LINUX:   source .venv/bin/activate
 pip install -r requirements-dev.txt
-npm install  # Necessary for TypeScript development
+yarn
 ```
 
 Running these commands will install all of the necessary components for development.
