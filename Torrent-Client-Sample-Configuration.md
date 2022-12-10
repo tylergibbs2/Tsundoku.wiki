@@ -4,7 +4,7 @@ I personally recommend that, whichever torrent client you choose, you set it up 
 
 These setup guides are for newer users. Users with a more advanced configuration setup are likely to be able to complete installation without these guides. If you need further assistance, please feel free to ask for help on the [Discord](https://discord.gg/thxN858gXm).
 
-### Contents
+## Contents
 
 - [Deluge](#Deluge)
 - [qBittorrent](#qBittorrent)
