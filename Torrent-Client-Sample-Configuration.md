@@ -12,14 +12,27 @@ These setup guides are for newer users. Users with a more advanced configuration
 
 ## Deluge
 
+### Configuration in Deluge
+
+Setup for Deluge requires a 3rd party plugin to enable the API so Tsundoku can interact with it.
+The steps for installing that plugin can be [found here](https://github.com/idlesign/deluge-webapi#installation).
+
+The WebAPI and the WebUi plugins are both required for Tsundoku to connect with Deluge. The default port is set to `8112` and the default password is `deluge`. There is no username involved in this process. Password changes require a restart of Deluge to take effect.
+
+![deluge-configuration](https://user-images.githubusercontent.com/1884865/206813370-ace3d9ce-9efa-4f22-a180-580a2fd08c58.png)
+
+### Configuration for Deluge in Tsundoku
+
+![deluge-tsundoku-configuration](https://user-images.githubusercontent.com/1884865/206813213-15aa3594-5d9e-458b-b9df-1975d5904510.png)
+
 
 ## qBittorrent
 
-#### Configuration in qBittorrent
+### Configuration in qBittorrent
 
-![qbittorrent-configuration](https://user-images.githubusercontent.com/1884865/206811974-d2ac35d1-e436-493a-a5f2-8298397cfb1b.png)
+![qbittorrent-configuration](https://user-images.githubusercontent.com/1884865/206813676-96181c6b-4ef4-4598-9cae-186679f5f15f.png)
 
-#### Configuration for qBittorrent in Tsundoku
+### Configuration for qBittorrent in Tsundoku
 
 *NOTE:* The client host is listed as `qbittorrent` in this screenshot because in this image I have qBittorrent installed as a Docker container, and that container's name is `qbittorrent`.
 
@@ -27,3 +40,13 @@ These setup guides are for newer users. Users with a more advanced configuration
 
 
 ## Transmission
+
+### Configuration in Transmission
+
+By default it looks like the password field is filled out, but there is no password set. I recommend clearing that field and entering your own secure password.
+
+![transmission-configuration](https://user-images.githubusercontent.com/1884865/206814027-371c4912-8a27-4c1a-9151-88bfbdf8077d.png)
+
+### Configuration for Transmission in Tsundoku
+
+![transmission-tsundoku-configuration](https://user-images.githubusercontent.com/1884865/206813783-15a71fe7-5ded-4b5b-af88-614dd72e03ea.png)
