@@ -41,6 +41,8 @@ The WebAPI and the WebUi plugins are both required for Tsundoku to connect with 
 
 ## Transmission
 
+*I've only tested with version 3.x.x.*
+
 ### Configuration in Transmission
 
 By default it looks like the password field is filled out, but there is no password set. I recommend clearing that field and entering your own secure password.
