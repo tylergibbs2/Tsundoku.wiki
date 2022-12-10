@@ -1,1 +1,7 @@
-Welcome to the Tsundoku wiki!
+# Welcome!
+
+Tsundoku is a tool that was written with home media servers in mind. The goal is to be able to automatically download, rename, and move files to put them in the correct location and format for streaming/metadata fetching. Along the way it gained other neat features like post-processing (reduces file sizes!), search and batch processing from Nyaa, and webhook notifications.
+
+If you have an idea for something you would like to see in this app, please do not hesitate to [create a feature request](https://github.com/tylergibbs2/Tsundoku/issues/new?labels=feature%20request&template=feature_request.md). I can't guarantee that your idea will make it into the app, but if it seems to be a good fit then there's a good chance it will.
+
+See the sidebar for pages that can provide assistance in setup and installation.
