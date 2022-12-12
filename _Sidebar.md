@@ -2,5 +2,5 @@
 
 * Installing Tsundoku
 * Frequently Asked Questions (FAQ)
-* [[Torrent Client Sample Configuration]]
+* [[Torrent client sample configurations]]
 * [[Content format strings]]
