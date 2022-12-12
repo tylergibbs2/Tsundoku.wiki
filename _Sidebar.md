@@ -1,4 +1,4 @@
-### General
+## General
 
 * Installing Tsundoku
 * Frequently Asked Questions (FAQ)
