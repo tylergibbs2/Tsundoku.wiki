@@ -10,3 +10,7 @@ If you have an idea for something you would like to see in this app, please do n
 * [[Frequently Asked Questions (FAQ)]]
 * [[Torrent client sample configurations]]
 * [[Content format strings]]
+
+## Development
+
+* [[Environment setup]]
