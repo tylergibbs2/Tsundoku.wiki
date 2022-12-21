@@ -24,6 +24,7 @@ Usage: `python -m tsundoku --<command>`
 
 | Command | Description | Sample usage |
 |---------|-------------|--------------|
+|`bundle`|Creates a zip bundle with necessary files for running|`tsundoku --bundle`|
 |`test`|Runs all unit tests|`tsundoku --test`|
 |`dbshell`|Spawns an interactive database shell|`tsundoku --dbshell`|
 |`migrate`|Runs database migrations|`tsundoku --migrate`|
