@@ -18,8 +18,6 @@ $ pre-commit install
 
 ## App subcommands
 
-Below is a list of several subcommands that exist for testing purposes.
-
 Usage: `python -m tsundoku --<command>`
 
 | Command | Description | Sample usage |
@@ -29,8 +27,8 @@ Usage: `python -m tsundoku --<command>`
 |`dbshell`|Spawns an interactive database shell|`tsundoku --dbshell`|
 |`migrate`|Runs database migrations|`tsundoku --migrate`|
 |`create-user`|Runs a form to create a user|`tsundoku --create-user`|
-|`--l10n-compat <locale1:string> <locale2:string>`|Checks l10n compatibility between two locales|`tsundoku --l10n-compat en ru`|
-|`--l10n-duplicates <locale:string>`|Checks a locale for duplicate translation keys|`tsundoku --l10n-duplicates en`|
+|`l10n-compat <locale1:string> <locale2:string>`|Checks l10n compatibility between two locales|`tsundoku --l10n-compat en ru`|
+|`l10n-duplicates <locale:string>`|Checks a locale for duplicate translation keys|`tsundoku --l10n-duplicates en`|
 
 ## Building the frontend
 
