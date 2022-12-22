@@ -1,1 +1,0 @@
-So, you've finished [[Installing Tsundoku]]. What's next?
