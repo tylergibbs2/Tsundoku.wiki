@@ -8,7 +8,7 @@ If you have an idea for something you would like to see in this app, please do n
 
 * [[Installing Tsundoku]]
 * [[Torrent client setup]]
-* [[Getting Started]]
+* [[The First Show]]
 * [[Frequently Asked Questions (FAQ)]]
 * [[Content format strings]]
 * [[Webhook setup]]
