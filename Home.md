@@ -4,11 +4,14 @@ Tsundoku is a tool written with home media servers in mind. The goal is to be ab
 
 If you have an idea for something you would like to see in this app, please do not hesitate to [create a feature request](https://github.com/tylergibbs2/Tsundoku/issues/new?labels=feature%20request&template=feature_request.md). I can't guarantee that your idea will make it into the app, but if it seems to be a good fit then there's a good chance it will.
 
-## General
+## Initial Setup
 
 * [[Installing Tsundoku]]
 * [[Torrent client setup]]
 * [[The First Show]]
+
+## General
+
 * [[Frequently Asked Questions (FAQ)]]
 * [[Content format strings]]
 * [[Webhook setup]]
