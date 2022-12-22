@@ -4,6 +4,8 @@ Depending on your setup, the type of installation you prefer may differ. Below, 
 * **[Release Installation](#release-installation)**
 * **[Source Installation](#sourcerelease-installation)**
 
+Already finished installing? Check out [[Getting Started]].
+
 ## Docker Installation (Recommended)
 
 1. Copy the [`docker-compose.yml`](https://github.com/tylergibbs2/Tsundoku/blob/master/docker-compose.yml) file from the repository.
