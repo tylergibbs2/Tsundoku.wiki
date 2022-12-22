@@ -7,6 +7,7 @@
 ## General
 
 * [[Frequently Asked Questions (FAQ)]]
+* [[Post-processing]]
 * [[Content format strings]]
 * [[Webhook setup]]
 
