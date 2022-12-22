@@ -1,1 +1,3 @@
-So, you've finished the [[Torrent client setup]]. What's next?
+So, you've finished the [[Torrent client setup]]. What's next? Well, you're ready to start downloading some anime!
+
+The first step is to ensure that you've decided which folder you want Tsundoku to place the downloaded files in. You can set the destination in `Config > General`, the setting is called `Folder Placement`. If you don't change this setting, completed files will be put in a folder in the directory they're already in.
