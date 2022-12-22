@@ -4,7 +4,7 @@ Depending on your setup, the type of installation you prefer may differ. Below, 
 * **[Release Installation](#release-installation)**
 * **[Source Installation](#sourcerelease-installation)**
 
-Already finished installing? Check out [[Getting Started]].
+Already finished installing? Check out [[Torrent client setup]].
 
 ## Docker Installation (Recommended)
 
