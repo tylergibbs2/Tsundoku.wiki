@@ -1,7 +1,7 @@
 ## General
 
 * [[Installing Tsundoku]]
-* [[Your first anime]]
+* [[Getting Started]]
 * [[Frequently Asked Questions (FAQ)]]
 * [[Torrent client sample configurations]]
 * [[Content format strings]]
