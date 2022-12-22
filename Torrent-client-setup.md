@@ -6,6 +6,8 @@ These setup guides are for newer users. Users with a more advanced configuration
 
 All the configuration shown below in Tsundoku can be found under `Config > Torrent Client`.
 
+Already finished setting up your download client? Check out [[The First Show]].
+
 ## Contents
 
 - [Deluge](#Deluge)
