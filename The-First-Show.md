@@ -30,3 +30,5 @@ The discover process is quite self-explanatory. You select a show to download, t
 </details>
 
 Now that the form is filled out, you're good to click `Add show` in the bottom right! Tsundoku will now process any releases of the show it has already seen, as well as watch for new releases.
+
+If you don't use Discover Mode, you're free to type in any title that you wish. I recommend checking the RSS feeds for how they're named in order to find a good match.
