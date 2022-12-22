@@ -1,9 +1,9 @@
 ## General
 
 * [[Installing Tsundoku]]
+* [[Torrent client setup]]
 * [[Getting Started]]
 * [[Frequently Asked Questions (FAQ)]]
-* [[Torrent client sample configurations]]
 * [[Content format strings]]
 * [[Webhook setup]]
 
