@@ -10,6 +10,7 @@
 * [[Post-processing]]
 * [[Content format strings]]
 * [[Webhook setup]]
+* [[Environment variables]]
 
 ## Development
 
