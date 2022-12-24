@@ -11,6 +11,7 @@
 * [[Content format strings]]
 * [[Webhook setup]]
 * [[Environment variables]]
+* [[Translations]]
 
 ## Development
 
