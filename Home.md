@@ -17,6 +17,7 @@ If you have an idea for something you would like to see in this app, please do n
 * [[Content format strings]]
 * [[Webhook setup]]
 * [[Environment variables]]
+* [[Translations]]
 
 ## Development
 
