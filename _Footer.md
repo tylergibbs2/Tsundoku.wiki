@@ -1,1 +1,1 @@
-[Return to home](https://github.com/tylergibbs2/Tsundoku/wiki)
+[Return to home](https://github.com/tylergibbs2/Tsundoku/wiki) | [Live Support on Discord](https://discord.gg/thxN858gXm)
