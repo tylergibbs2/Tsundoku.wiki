@@ -25,3 +25,4 @@ Join the [Discord](https://discord.gg/thxN858gXm) if you're looking for more per
 
 * [[Environment setup]]
 * [[Custom sources]]
+* [[JSON API]]
