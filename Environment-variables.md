@@ -1,5 +1,3 @@
-## Environment variables
-
 Environment variables and their uses are listed below.
 
 All environment variables are optional. None of these are required to be set.
