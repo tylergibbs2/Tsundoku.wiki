@@ -1,6 +1,6 @@
 Post-processing in Tsundoku's case is the act of re-encoding downloaded releases for lower file sizes. Ffmpeg is required.
 
-If you installed Tsundoku via Docker, ffmpeg will already be available and ready to use. Otherwise, the ffmpeg executable will need to be accessible via shell command `ffmpeg`.
+If you installed Tsundoku via Docker, ffmpeg will already be available and ready to use. Otherwise, the ffmpeg executable will need to be accessible via shell command `ffmpeg`. If Tsundoku cannot access ffmpeg, post-processing will be disabled and it will inform you that ffmpeg cannot be found.
 
 Files will be re-encoded with H.264. You can disable post-processing for specific shows be clicking the magic wand button in the top right when editing or adding new shows.
 
