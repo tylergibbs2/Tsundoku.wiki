@@ -1,1 +1,1 @@
-.
+[Documentation](https://tsundoku.moe/)
