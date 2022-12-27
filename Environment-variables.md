@@ -2,6 +2,8 @@
 
 Environment variables and their uses are listed below.
 
+All environment variables are optional. None of these are required to be set.
+
 | Variable | Type | Description | Sample value | Notes |
 |----------|------|-------------|--------------|-------|
 |`HOST`|string|Which host to run the application under|`localhost`|**Will override any configuration option**|
