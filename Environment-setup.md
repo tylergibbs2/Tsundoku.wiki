@@ -4,26 +4,18 @@ I recommend setting up a Python `venv` for local development. If you installed f
 
 ## Additional requirements
 
-The following two commands will install and setup the additional dependencies required for code formatting and unit testing. Installing the `requirements-dev.txt` file will also install everything from the original `requirements.txt` file.
-
-The `pre-commit install` command is only necessary if you intend on committing your changes. It installs two git pre-commit hooks:
-
-1. Black for Python
-2. Prettier for all other files
+Additional requirements are needed to perform actions such as code formatting, code linting, and testing.
 
 ```bash
-$ python -m pip install -r requirements-dev.txt
-$ pre-commit install
+$ uv sync --locked --all-extras
 ```
 
 ## App subcommands
 
-Usage: `python -m tsundoku --<command>`
+Usage: `uv run python -m tsundoku --<command>`
 
 | Command | Description | Sample usage |
 |---------|-------------|--------------|
-|`bundle`|Creates a zip bundle with necessary files for running|`tsundoku --bundle`|
-|`test`|Runs all unit tests|`tsundoku --test`|
 |`dbshell`|Spawns an interactive database shell|`tsundoku --dbshell`|
 |`migrate`|Runs database migrations|`tsundoku --migrate`|
 |`create-user`|Runs a form to create a user|`tsundoku --create-user`|
@@ -33,19 +25,21 @@ Usage: `python -m tsundoku --<command>`
 ## Building the frontend
 
 ```bash
-$ yarn dev
+$ bun dev
 ```
 
-The `yarn dev` command will build the frontend and watch for code changes.
+The `bun dev` command will build the frontend and watch for code changes.
 
 If the app is in debug mode, the bundle file that is built will not be cache-busted. You will likely have to refresh without cache (`Ctrl+Shift+R` on Chrome) in order to see JavaScript code changes. 
 
 ## Code formatting
 
-If your code is not automatically formatted by the pre-commit hooks, please format your code manually before opening any pull requests.
+Please format your code manually before opening any pull requests.
 
 ```bash
-$ black .                 # formats Python files
+$ uv run ruff format      # formats Python files
+$ uv run ruff check --fix # lints all Python files
+$ uv run ty check         # runs type-checking on Python files
 $ yarn run prettier . -w  # formats all other files
 ```
 
