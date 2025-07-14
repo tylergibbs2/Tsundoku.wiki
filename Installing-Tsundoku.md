@@ -1,6 +1,6 @@
 Depending on your setup, the type of installation you prefer may differ. Below, instructions are provided for installation with Docker and installation from source.
 
-* **[Docker Installation](#docker-installation-recommended)**
+* **[Docker Installation (recommended)](#docker-installation-recommended)**
 * **[Source Installation](#sourcerelease-installation)**
 
 Already finished installing? Check out [[Torrent client setup]].
