@@ -1,4 +1,4 @@
-Depending on your setup, the type of installation you prefer may differ. Below, instructions are provided for installation with Docker, installation from a release, and installation from source.
+Depending on your setup, the type of installation you prefer may differ. Below, instructions are provided for installation with Docker and installation from source.
 
 * **[Docker Installation](#docker-installation-recommended)**
 * **[Source Installation](#sourcerelease-installation)**
