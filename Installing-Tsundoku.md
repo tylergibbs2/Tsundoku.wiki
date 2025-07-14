@@ -17,8 +17,8 @@ Updating is as simple as running `docker compose pull` and `docker compose up -d
 
 ### Requirements
 
-- (uv)[https://docs.astral.sh/uv/]
-- (Bun)[https://bun.sh/]
+- [uv](https://docs.astral.sh/uv/)
+- [Bun](https://bun.sh/)
 
 ### Initial Setup
 
